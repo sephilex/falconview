@@ -12,7 +12,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header><a class="brand" href="../">FalconView</a><nav aria-label="Pages"><a href="../support/">Support</a><a href="../zh/privacy/" lang="zh-Hans">中文</a></nav></header>
   <main id="main">
-    <p class="eyebrow">UPDATED NOVEMBER 27, 2026</p>
+    <p class="eyebrow">UPDATED DECEMBER 3, 2026</p>
     <h1>Privacy Policy</h1>
     <p class="intro">FalconView for Frigate connects your iPhone or iPad to the Frigate server you choose. Here is how connection details, purchases and optional notifications are handled, and how you can manage them.</p>
     <div class="highlights" aria-label="At a glance">
@@ -22,32 +22,28 @@
     </div>
     <section>
       <h2>Your Frigate connection</h2>
-      <p>Server addresses and preferences are stored on your device. Passwords and login sessions are protected by the iOS Keychain and used to authenticate with your Frigate. These credentials are not sent to our notification relay.</p>
-      <p>Live video, audio, snapshots (including Home Screen widget snapshots), recordings, searches and exports are requested directly from your selected server. Previews, widget snapshots and downloaded media may be cached locally on your device. Saving or sharing a file is an action you choose; files saved to Photos or Files are managed there. Your Frigate server and its administrator control the original recordings and server-side retention.</p>
+      <p>You manage server addresses and preferences on your device. The iOS Keychain protects passwords and login sessions used to sign in to your Frigate. These credentials are not sent to our notification relay.</p>
+      <p>Your device requests live video, audio, recordings and widget snapshots directly from your Frigate server. Searches and exports also go directly to that server. Previews and downloads may be cached on your device. You can delete exported files from Photos or Files. Your Frigate administrator manages the original recordings.</p>
     </section>
     <section>
       <h2>If you turn on notifications</h2>
-      <p>Our relay and Apple’s push notification service deliver alerts from your Frigate. The relay stores installation and subscription identifiers, a device notification token, Apple app verification information, and settings needed to route those alerts. If you turn on optional Live Activities, the relay also stores encrypted Live Activity push-to-start and activity update tokens to start, update and end lock-screen alert cards, and clears active activity tokens when alerts end or are dismissed. Notification tokens and delivery credentials are encrypted in storage.</p>
+      <p>When you enable push notifications, our relay uses installation and subscription identifiers, Apple app verification information, a device push token and your notification settings to deliver Frigate alerts through Apple. Push tokens and delivery credentials are encrypted. If you enable Live Activities, the relay also uses encrypted activity tokens to update alerts on the Lock Screen and Dynamic Island. It clears the update token when the event ends or the activity is dismissed.</p>
       <p>Your Frigate sends notification content to the relay, which decrypts it to prepare a notification for Apple. This can include a title, message, camera name, event or review identifier, and a thumbnail reference. Your device fetches notification images directly from your Frigate or the image service referenced in the notification.</p>
       <p>Connection and delivery records, such as IP addresses, timestamps, delivery status and errors, support security and troubleshooting. This information is used to operate and protect the notification service, rather than for advertising or cross-app tracking.</p>
-    </section>
-    <section>
-      <h2>FalconView Pro purchases</h2>
-      <p>Apple processes purchases and restores through the App Store. When you have registered this device for push notifications, the app sends Apple-signed transaction information to our notification relay to verify Pro access. This includes transaction and original purchase identifiers, the product, purchase and expiry dates, and ownership information. The relay associates purchase and entitlement records with your installation and checks their status with Apple to handle renewals, expiry and refunds. We do not receive your payment card or bank details.</p>
-      <p>You can manage or cancel a subscription in your Apple Account settings. Removing a server or deleting the app does not cancel a subscription or automatically erase purchase records. For requests about purchase or entitlement information held by our relay, use the contact details below.</p>
+      <p>Apple handles Pro purchases and restores. If you have registered this device for push notifications, the app sends Apple-signed transaction information to our relay. The relay links the transaction ID, product and entitlement status to this installation to verify renewals, expiry and refunds.</p>
     </section>
     <section>
       <h2>At-home rule</h2>
       <p>This feature is optional. When you turn it on, the app uses iOS Location Services to tell whether you are home, and pauses or reduces notifications while you are home according to the rule you set. Setting your home location needs "While Using" location access; detecting arrivals and departures while the app is closed needs "Always" access.</p>
-      <p>Your home coordinates and radius stay on your device and are never sent to us. The app only reports "home" or "away", with how long that status stays valid, to our notification relay, together with the rule you chose (for example, which cameras still notify you at home, and how long before an outdated status returns to normal notifications). The relay uses this to decide whether to deliver a notification.</p>
+      <p>Your device uses your home coordinates and radius locally to determine whether you are home. The relay receives your “home” or “away” status and uses your camera choices and notification rules to decide whether to deliver an alert.</p>
       <p>You can turn the rule off or remove your home location in the app at any time, or revoke location access in iOS Settings; notifications then follow your normal settings.</p>
     </section>
     <section>
-      <h2>Keeping and removing information</h2>
-      <p>Local connection details remain until you remove the saved server or clear them through the app. Signing out clears the active login session. Removing a connection does not delete recordings from your Frigate or files you have saved elsewhere.</p>
-      <p>The relay keeps notification content encrypted while it is waiting for delivery, and clears that content when delivery finishes or its subscription is revoked. Installation, subscription, purchase, entitlement and delivery metadata can remain afterwards; there is currently no fixed automatic deletion schedule for all of these records.</p>
-      <p>Turning off receiving pauses delivery. Events your Frigate continues sending can still be received and logged while delivery is paused. Signing out or removing a server requests revocation of its app subscription; if the network is unavailable, cleanup may remain pending until it can be retried. These actions do not remove every historical record or the registration on your Frigate server, or recall notifications Apple has already received. Your server administrator can remove its registration to stop sending events.</p>
-      <p>Contact us to request access to, correction of, or deletion of relay information associated with your installation. We will verify the request and explain any records that still need to be kept for security or legal reasons.</p>
+      <h2>Turning features off and deleting data</h2>
+      <p>Signing out clears the current login session. You can remove a server connection in the app. You manage original recordings on your Frigate server and exported copies in Photos or Files.</p>
+      <p>Notification content is encrypted while awaiting delivery and cleared when delivery finishes or the push subscription is revoked. Installation, subscription, Pro transaction and delivery records have no single automatic deletion deadline.</p>
+      <p>Pausing notifications stops delivery. The relay may still receive and log events from Frigate. To stop Frigate from sending events, its administrator can remove the notification registration. When you sign out or remove a connection, the app requests revocation of that push subscription and can retry when the network is available.</p>
+      <p>Use the email address below to request access to, correction of or deletion of relay records linked to this installation. We will verify your request and explain if any records cannot be deleted for security or legal reasons.</p>
     </section>
     <section>
       <h2>Services involved</h2>
@@ -56,8 +52,8 @@
     </section>
     <section>
       <h2>Your choices and contact</h2>
-      <p>You can use the app without enabling push notifications. Manage receiving in Settings, notification permissions and lock-screen previews in iOS Settings, saved connections in the app, and media or registrations on your Frigate with its administrator.</p>
-      <p>For support or privacy requests, contact the app’s developer, Sephilex, at the address below. Messages you send are used to respond and follow up on your request and may be retained with that correspondence. Please avoid sending passwords, tokens or camera footage unless needed and specifically requested.</p>
+      <p>You can turn off push notifications in the app and adjust notification permissions and Lock Screen previews in iOS Settings. You can manage or cancel Pro subscriptions in your Apple Account settings. Deleting the app does not cancel a subscription.</p>
+      <p>For support or privacy questions, email the developer, Sephilex, at the address below. We use the correspondence to respond to your request and follow up. Please do not send passwords or push tokens.</p>
       <div class="contact"><a href="mailto:sephilex@gmail.com">sephilex@gmail.com</a> · <a href="../support/">Support and privacy requests</a></div>
     </section>
     <section>
